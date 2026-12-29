@@ -1,0 +1,186 @@
+/**
+ * GitHub README Page Sync — Theme-Agnostic Styles
+ * Inherits font, text color, and link color from the active WordPress theme (light or dark).
+ */
+
+.ghrps-project {
+  color: inherit;
+  font-family: inherit;
+  line-height: 1.65;
+}
+
+.ghrps-notice {
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  background: color-mix(in srgb, currentColor 5%, transparent);
+}
+
+.ghrps-meta-bar {
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  background: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+.ghrps-meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.ghrps-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.82em;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+
+.ghrps-pill-link {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ghrps-description {
+  margin: 10px 0 0;
+  opacity: 0.85;
+}
+
+.ghrps-section {
+  margin: 22px 0;
+}
+
+.ghrps-release-box {
+  padding: 16px 18px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  background: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+.ghrps-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.ghrps-section-head h3 {
+  margin: 0;
+}
+
+.ghrps-btn,
+.ghrps-asset-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 13px;
+  border-radius: 7px;
+  border: 1px solid color-mix(in srgb, currentColor 24%, transparent);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  text-decoration: none;
+  font-size: 0.88em;
+  font-weight: 600;
+}
+
+.ghrps-btn:hover,
+.ghrps-asset-btn:hover {
+  background: color-mix(in srgb, currentColor 13%, transparent);
+  text-decoration: none;
+}
+
+.ghrps-asset-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ghrps-asset-btn small {
+  opacity: 0.72;
+  font-weight: 400;
+}
+
+.ghrps-readme pre {
+  overflow-x: auto;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+
+.ghrps-readme code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.88em;
+}
+
+.ghrps-readme img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.ghrps-readme blockquote {
+  margin: 14px 0;
+  padding: 4px 14px;
+  border-left: 3px solid color-mix(in srgb, currentColor 35%, transparent);
+  opacity: 0.9;
+}
+
+.ghrps-table-wrap {
+  overflow-x: auto;
+  margin: 14px 0;
+}
+
+.ghrps-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ghrps-table-wrap th,
+.ghrps-table-wrap td {
+  padding: 8px 10px;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  text-align: left;
+}
+
+.ghrps-commit-list {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ghrps-commit-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  background: color-mix(in srgb, currentColor 3%, transparent);
+}
+
+.ghrps-sha {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.ghrps-commit-msg {
+  flex: 1 1 260px;
+  font-weight: 500;
+}
+
+.ghrps-commit-meta {
+  font-size: 0.82em;
+  opacity: 0.72;
+}
